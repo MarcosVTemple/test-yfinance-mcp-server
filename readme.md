@@ -1,1 +1,1 @@
-# teste de criacao de servidor mcp e deploi com FastMCP
+# teste de criacao de servidor mcp e deploy com FastMCP
